@@ -1,0 +1,23 @@
+{
+  "type": "evaluation",
+  "schema_version": "2.0",
+  "evaluation_id": "5288303f-0eb4-47e1-a3ab-f8aac85e5ef3",
+  "created_at": "2025-11-22T11:13:58.788509",
+  "template": {
+    "object_id": "iphone-13-128",
+    "title": "iPhone 13 128GB",
+    "category_path": "Телефоны/Apple"
+  },
+  "device": {
+    "model": "iPhone 13",
+    "serial_number": null
+  },
+  "defect_tabs": [],
+  "evaluator_data": {
+    "price_adjustments": [],
+    "final_price_rub": null,
+    "notes": null,
+    "evaluator_id": null,
+    "evaluated_at": null
+  }
+}

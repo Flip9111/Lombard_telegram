@@ -1,0 +1,23 @@
+{
+  "type": "evaluation",
+  "schema_version": "2.0",
+  "evaluation_id": "81685c4b-ebfc-4e9d-9ce8-06b2de98b200",
+  "created_at": "2025-11-19T18:55:17.115446",
+  "template": {
+    "object_id": "a1b2c3d4-e5f6-4789-a012-b3c4d5e6f789",
+    "title": "Типовой шаблон iPhone",
+    "category_path": "Техника/Телефоны/iPhone"
+  },
+  "device": {
+    "model": "",
+    "serial_number": null
+  },
+  "defect_tabs": [],
+  "evaluator_data": {
+    "price_adjustments": [],
+    "final_price_rub": null,
+    "notes": null,
+    "evaluator_id": null,
+    "evaluated_at": null
+  }
+}

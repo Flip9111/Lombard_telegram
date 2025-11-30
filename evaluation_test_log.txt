@@ -1,0 +1,1516 @@
+Test started at 2025-11-22 11:15:14.885694
+==================================================
+
+[11:15:15] TEST: --- STEP 1: Operator starts evaluation ---
+
+[11:15:15] BOT (Answer): Reply to 1001
+   > Text: Перед началом оценки выберите, что именно оценивается.
+Сначала укажите категорию:
+
+[11:15:15] TEST: --- STEP 2: Operator selects category ---
+
+[11:15:15] BOT (Edit): Edit message for 1001
+   > Text: Уточните подкатегорию:
+
+[11:15:15] BOT (Callback Answer): Answer to 1001
+   > Ack
+
+[11:15:15] BOT (Edit): Edit message for 1001
+   > Text: Категория: Телефоны / Apple
+
+Шаблоны в этой категории:
+• iPhone 13 128GB
+
+Выберите шаблон товара:
+
+[11:15:15] BOT (Callback Answer): Answer to 1001
+   > Ack
+
+[11:15:15] TEST: --- STEP 3: Operator selects template ---
+
+[11:15:15] BOT (Edit): Edit message for 1001
+   > Text: ✓ Выбран шаблон: iPhone 13 128GB
+
+Оценка создана (ID: 15a4624b-20c7-4c37-8418-48abcd4daf91)
+Категория: Телефоны/Apple
+
+Начинаем заполнение карточки товара...
+
+[11:15:15] BOT (Callback Answer): Answer to 1001
+   > Ack
+
+[11:15:15] BOT (Answer): Reply to 1001
+   > Text: 📋 <b>Оценка дефектов</b>
+
+Выберите вкладку для оценки состояния товара:
+
+
+[11:15:15] TEST: State after template choice: EvaluationSetupStates:choosing_defect_tab
+
+[11:15:15] TEST: --- STEP 4: Operator fills defects ---
+
+[11:15:15] BOT (Callback Answer): Answer to 1001
+   > Ack
+
+[11:15:15] BOT (Edit): Edit message for 1001
+   > Text: 📂 <b>Экран</b>
+
+Выберите критерий для оценки:
+
+[11:15:15] BOT (Callback Answer): Answer to 1001
+   > Ack
+
+[11:15:15] BOT (Callback Answer): Answer to 1001
+   > Text: ✓ Выбор сохранен, Alert: False
+
+[11:15:15] BOT (Answer): Reply to 1001
+   > Text: ✅ Выбор сохранен: <b>Царапины</b> - Мелкие
+
+Вы можете приложить фото дефекта или продолжить без него.
+
+[11:15:15] BOT (Callback Answer): Answer to 1001
+   > Ack
+
+[11:15:15] BOT (Edit): Edit message for 1001
+   > Text: 📂 <b>Экран</b>
+
+Выберите критерий для оценки:
+
+[11:15:15] BOT (Callback Answer): Answer to 1001
+   > Ack
+
+[11:15:15] BOT (Answer): Reply to 1001
+   > Text: ✅ Вкладка 'Экран' завершена!
+
+[11:15:15] BOT (Answer): Reply to 1001
+   > Text: 📋 <b>Оценка дефектов</b>
+
+Выберите вкладку для оценки состояния товара:
+
+
+[11:15:15] BOT (Callback Answer): Answer to 1001
+   > Ack
+
+[11:15:15] BOT (Answer): Reply to 1001
+   > Text: ✅ <b>Заполнение завершено!</b>
+
+📦 <b>Товар:</b> iPhone 13 128GB
+📝 <b>Атрибуты:</b> 0 заполнено
+⚠️ <b>Дефекты:</b> 1 отмечено
+
+Отправить оценку оценщику?
+
+[11:15:15] TEST: --- STEP 5: Operator sends to evaluator ---
+
+[11:15:15] BOT (Edit): Edit message for 1001
+   > Text: ✅ Карточка товара заполнена и отправлена оценщику.
+
+Шаблон: iPhone 13 128GB
+
+[11:15:15] BOT (Callback Answer): Answer to 1001
+   > Ack
+
+[11:15:15] BOT (Answer): Reply to 1001
+   > Text: Запрос на оценку создан.
+Лот: Лот Телефоны / Apple / iPhone 13 128GB - 22.11.2025 11:15
+Код: LOT-20251122111515-C58C1443
+Ждите оценщика.
+
+[11:15:15] BOT: Send Message to 2001
+   > Text: 🔔 <b>Новый запрос на оценку</b>.
+Нажмите кнопку ниже:
+Markup: inline_keyboard=[[InlineKeyboardButton(text='✅ Принять оценку', url=None, callback_data='evaluation_accept_1', web_app=None, login_url=None, switch_inline_query=None, switch_inline_query_current_chat=None, switch_inline_query_chosen_chat=None, callback_game=None, pay=None)]]
+
+[11:15:15] CHECK: Last message to: 2001
+
+[11:15:15] INFO: Request ID: 1
+
+[11:15:15] TEST: --- STEP 6: Evaluator accepts ---
+
+[11:15:15] BOT (Callback Answer): Answer to 2001
+   > Text: Вы приняли оценку., Alert: False
+
+[11:15:15] BOT: Send Message to 1001
+   > Text: Оценка активирована.
+Лот Телефоны / Apple / iPhone 13 128GB - 22.11.2025 11:15
+Код лота: LOT-20251122111515-C58C1443
+Диалог открыт.
+Markup: None
+
+[11:15:15] BOT: Send Message to 2001
+   > Text: 📋 <b>Детали оценки #1</b>
+
+<b>Лот:</b> Лот Телефоны / Apple / iPhone 13 128GB - 22.11.2025 11:15
+<b>Код:</b> LOT-20251122111515-C58C1443
+
+━━━━━━━━━━━━━━━━
+<b>📝 Атрибуты товара:</b>
+
+
+━━━━━━━━━━━━━━━━
+<b>⚠️ Дефекты:</b>
+
+
+<b>Экран:</b>
+  • <b>Царапины:</b> Мелкие
+Markup: None
+
+[11:15:15] BOT: Send Message to 2001
+   > Text: ━━━━━━━━━━━━━━━━
+
+📊 <b>Готовы начать оценку?</b>
+
+Дефектов для оценки: <b>1 шт.</b>
+
+Нажмите кнопку ниже:
+Markup: inline_keyboard=[[InlineKeyboardButton(text='💰 Начать оценку', url=None, callback_data='start_assessment:1', web_app=None, login_url=None, switch_inline_query=None, switch_inline_query_current_chat=None, switch_inline_query_chosen_chat=None, callback_game=None, pay=None)]]
+
+[11:15:15] TEST: --- STEP 7: Evaluator starts assessment ---
+
+[11:15:15] BOT (Callback Answer): Answer to 2001
+   > Ack
+
+[11:15:15] BOT (Answer): Reply to 2001
+   > Text: 💰 <b>Шаг 1: Базовая цена</b>
+
+Укажите цену товара в идеальном состоянии (в рублях):
+
+[11:15:15] TEST: --- STEP 8: Evaluator enters base price ---
+
+[11:15:15] BOT (Answer): Reply to 2001
+   > Text: ✅ <b>Базовая цена:</b> 50,000 ₽
+
+[11:15:15] BOT (Answer): Reply to 2001
+   > Text: ⚠️ <b>Оценка дефекта 1/1</b>
+
+📂 <b>Категория:</b> Экран
+⚠️ <b>Дефект:</b> Царапины
+<b>Состояние:</b> Мелкие
+
+━━━━━━━━━━━━━━━━
+
+💰 Укажите вычет в рублях (0 - без вычета):
+
+[11:15:15] TEST: --- STEP 9: Evaluator assesses defect ---
+
+[11:15:15] BOT (Answer): Reply to 2001
+   > Text: ✅ Вычет сохранен: <b>2,000 ₽</b>
+
+Хотите добавить дополнительную информацию?
+
+[11:15:15] BOT (Callback Answer): Answer to 2001
+   > Ack
+
+[11:15:15] BOT (Answer): Reply to 2001
+   > Text: 📊 <b>Итоговая оценка</b>
+
+💰 Базовая цена: <b>50,000 ₽</b>
+⚠️ Всего дефектов: <b>1</b>
+📉 Общий вычет: <b>2,000 ₽</b>
+
+━━━━━━━━━━━━━━━━
+✅ <b>Итоговая цена: 48,000 ₽</b>
+
+<b>Детали по дефектам:</b>
+
+• Царапины: Мелкие
+  Вычет: <b>2,000 ₽</b> 
+
+[11:15:15] TEST: --- STEP 10: Evaluator sends result ---
+
+[11:15:15] BOT: Send Message to 1001
+   > Text: 📊 <b>Результат оценки</b>
+
+<b>Товар:</b> iPhone 13 128GB
+
+💰 <b>Базовая цена:</b> 50,000 ₽
+📉 <b>Общий вычет:</b> 2,000 ₽
+✅ <b>Итоговая цена:</b> 48,000 ₽
+
+━━━━━━━━━━━━━━━━
+<b>Детали по дефектам:</b>
+
+• <b>Царапины:</b> Мелкие
+  Вычет: <b>2,000 ₽</b> 
+Markup: inline_keyboard=[[InlineKeyboardButton(text='✅ Принять товар и завершить', url=None, callback_data='accept_and_close:1', web_app=None, login_url=None, switch_inline_query=None, switch_inline_query_current_chat=None, switch_inline_query_chosen_chat=None, callback_game=None, pay=None), InlineKeyboardButton(text='➕ Ввести еще дефекты', url=None, callback_data='add_more_defects:1', web_app=None, login_url=None, switch_inline_query=None, switch_inline_query_current_chat=None, switch_inline_query_chosen_chat=None, callback_game=None, pay=None)], [InlineKeyboardButton(text='🔄 Отправить на дооценку', url=None, callback_data='send_for_additional:1', web_app=None, login_url=None, switch_inline_query=None, switch_inline_query_current_chat=None, switch_inline_query_chosen_chat=None, callback_game=None, pay=None)], [InlineKeyboardButton(text='❌ Отказались', url=None, callback_data='reject_deal:1', web_app=None, login_url=None, switch_inline_query=None, switch_inline_query_current_chat=None, switch_inline_query_chosen_chat=None, callback_game=None, pay=None)]]
+
+[11:15:15] BOT (Callback Answer): Answer to 2001
+   > Text: ✅ Результат отправлен!, Alert: False
+
+[11:15:15] BOT (Answer): Reply to 2001
+   > Text: ✅ <b>Результат отправлен оператору!</b>
+
+Ожидайте решения оператора.
+
+[11:15:15] TEST: --- STEP 11: Operator accepts result ---
+
+[11:15:15] BOT (Callback Answer): Answer to 1001
+   > Text: ✅ Товар принят!, Alert: False
+
+[11:15:15] BOT (Edit): Edit message for 1001
+   > Text: ✅ <b>Товар принят! Оценка завершена</b>
+
+None
+
+[11:15:15] BOT: Send Message to 2001
+   > Text: ✅ <b>Оператор принял товар!</b>
+
+<b>Лот:</b> Лот Телефоны / Apple / iPhone 13 128GB - 22.11.2025 11:15
+
+Оценка успешно завершена.
+Markup: None
+
+[11:15:15] TEST: --- TEST COMPLETED SUCCESSFULLY ---
+
+
+
+--- Simulation started at 2025-11-22 11:22:29.675081 ---
+==================================================
+
+[11:22:29] DB: Created Operator user
+
+[11:22:29] DB: Created Evaluator user
+
+[11:22:29] DB: Created ItemTemplate
+
+
+
+--- Simulation started at 2025-11-22 11:22:47.531288 ---
+==================================================
+
+[11:22:47] FLOW: Step 1: Operator starts
+
+[11:22:47] BOT (Answer): Reply to 1000001
+   > Text: Перед началом оценки выберите, что именно оценивается.
+Сначала укажите категорию:
+
+[11:22:47] FLOW: Step 2: Operator selects template directly
+
+
+
+--- Simulation started at 2025-11-22 11:23:02.315998 ---
+==================================================
+
+[11:23:02] FLOW: Step 1: Operator starts
+
+[11:23:02] BOT (Answer): Reply to 1000001
+   > Text: Перед началом оценки выберите, что именно оценивается.
+Сначала укажите категорию:
+
+[11:23:02] FLOW: Step 2: Operator selects template directly
+
+
+
+--- Simulation started at 2025-11-22 11:23:19.236345 ---
+==================================================
+
+[11:23:19] FLOW: Step 1: Operator starts
+
+[11:23:19] BOT (Answer): Reply to 1000001
+   > Text: Перед началом оценки выберите, что именно оценивается.
+Сначала укажите категорию:
+
+[11:23:19] FLOW: Step 2: Operator selects template directly
+
+[11:23:19] BOT (Edit): Edit message for 1000001
+   > Text: ✓ Выбран шаблон: SimModel X 128GB
+
+Оценка создана (ID: b2462dde-f59a-4dd4-9b91-102ff9e4ad12)
+Категория: Simulation
+
+Начинаем заполнение карточки товара...
+
+[11:23:19] BOT (Callback Answer): Answer to 1000001
+   > Ack
+
+[11:23:19] BOT (Answer): Reply to 1000001
+   > Text: 📋 <b>Оценка дефектов</b>
+
+Выберите вкладку для оценки состояния товара:
+
+
+[11:23:19] FLOW: Step 3: Operator fills defects
+
+[11:23:19] BOT (Callback Answer): Answer to 1000001
+   > Ack
+
+[11:23:19] BOT (Edit): Edit message for 1000001
+   > Text: 📂 <b>Корпус</b>
+
+Выберите критерий для оценки:
+
+[11:23:19] BOT (Callback Answer): Answer to 1000001
+   > Ack
+
+[11:23:19] BOT (Callback Answer): Answer to 1000001
+   > Text: ✓ Выбор сохранен, Alert: False
+
+[11:23:19] BOT (Answer): Reply to 1000001
+   > Text: ✅ Выбор сохранен: <b>Царапины</b> - Мелкие
+
+Вы можете приложить фото дефекта или продолжить без него.
+
+[11:23:19] BOT (Callback Answer): Answer to 1000001
+   > Ack
+
+[11:23:19] BOT (Edit): Edit message for 1000001
+   > Text: 📂 <b>Корпус</b>
+
+Выберите критерий для оценки:
+
+[11:23:19] BOT (Callback Answer): Answer to 1000001
+   > Ack
+
+[11:23:19] BOT (Answer): Reply to 1000001
+   > Text: ✅ Вкладка 'Корпус' завершена!
+
+[11:23:19] BOT (Answer): Reply to 1000001
+   > Text: 📋 <b>Оценка дефектов</b>
+
+Выберите вкладку для оценки состояния товара:
+
+
+[11:23:19] BOT (Callback Answer): Answer to 1000001
+   > Ack
+
+[11:23:19] BOT (Answer): Reply to 1000001
+   > Text: ✅ <b>Заполнение завершено!</b>
+
+📦 <b>Товар:</b> SimModel X 128GB
+📝 <b>Атрибуты:</b> 0 заполнено
+⚠️ <b>Дефекты:</b> 1 отмечено
+
+Отправить оценку оценщику?
+
+[11:23:19] FLOW: Step 4: Send to Evaluator
+
+[11:23:19] BOT (Edit): Edit message for 1000001
+   > Text: ✅ Карточка товара заполнена и отправлена оценщику.
+
+Шаблон: SimModel X 128GB
+
+[11:23:19] BOT (Callback Answer): Answer to 1000001
+   > Ack
+
+[11:23:19] BOT (Answer): Reply to 1000001
+   > Text: Запрос на оценку создан.
+Лот: Лот Simulation / SimModel X 128GB - 22.11.2025 11:23
+Код: LOT-20251122112319-F571A92D
+Ждите оценщика.
+
+[11:23:19] BOT: Send Message to 6836116825
+   > Text: 🔔 <b>Новый запрос на оценку</b>.
+Нажмите кнопку ниже:
+
+[11:23:19] BOT: Send Message to 7139074295
+   > Text: 🔔 <b>Новый запрос на оценку</b>.
+Нажмите кнопку ниже:
+
+[11:23:19] BOT: Send Message to 2000001
+   > Text: 🔔 <b>Новый запрос на оценку</b>.
+Нажмите кнопку ниже:
+
+[11:23:19] FLOW: Step 5: Evaluator accepts
+
+[11:23:19] BOT (Callback Answer): Answer to 2000001
+   > Text: Вы приняли оценку., Alert: False
+
+[11:23:19] BOT: Send Message to 1000001
+   > Text: Оценка активирована.
+Лот Simulation / SimModel X 128GB - 22.11.2025 11:23
+Код лота: LOT-20251122112319-F571A92D
+Диалог открыт.
+
+[11:23:19] BOT: Send Message to 2000001
+   > Text: 📋 <b>Детали оценки #1</b>
+
+<b>Лот:</b> Лот Simulation / SimModel X 128GB - 22.11.2025 11:23
+<b>Код:</b> LOT-20251122112319-F571A92D
+
+━━━━━━━━━━━━━━━━
+<b>📝 Атрибуты товара:</b>
+
+
+━━━━━━━━━━━━━━━━
+<b>⚠️ Дефекты:</b>
+
+
+<b>Корпус:</b>
+  • <b>Царапины:</b> Мелкие
+
+[11:23:19] BOT: Send Message to 2000001
+   > Text: ━━━━━━━━━━━━━━━━
+
+📊 <b>Готовы начать оценку?</b>
+
+Дефектов для оценки: <b>1 шт.</b>
+
+Нажмите кнопку ниже:
+
+[11:23:19] FLOW: Step 6: Start Assessment
+
+[11:23:19] BOT (Callback Answer): Answer to 2000001
+   > Ack
+
+[11:23:19] BOT (Answer): Reply to 2000001
+   > Text: 💰 <b>Шаг 1: Базовая цена</b>
+
+Укажите цену товара в идеальном состоянии (в рублях):
+
+[11:23:19] FLOW: Step 7: Base Price
+
+[11:23:19] BOT (Answer): Reply to 2000001
+   > Text: ✅ <b>Базовая цена:</b> 100,000 ₽
+
+[11:23:19] BOT (Answer): Reply to 2000001
+   > Text: ⚠️ <b>Оценка дефекта 1/1</b>
+
+📂 <b>Категория:</b> Корпус
+⚠️ <b>Дефект:</b> Царапины
+<b>Состояние:</b> Мелкие
+
+━━━━━━━━━━━━━━━━
+
+💰 Укажите вычет в рублях (0 - без вычета):
+
+[11:23:19] FLOW: Step 8: Defect Deduction
+
+[11:23:19] BOT (Answer): Reply to 2000001
+   > Text: ✅ Вычет сохранен: <b>5,000 ₽</b>
+
+Хотите добавить дополнительную информацию?
+
+[11:23:19] BOT (Callback Answer): Answer to 2000001
+   > Ack
+
+[11:23:19] BOT (Answer): Reply to 2000001
+   > Text: 📊 <b>Итоговая оценка</b>
+
+💰 Базовая цена: <b>100,000 ₽</b>
+⚠️ Всего дефектов: <b>1</b>
+📉 Общий вычет: <b>5,000 ₽</b>
+
+━━━━━━━━━━━━━━━━
+✅ <b>Итоговая цена: 95,000 ₽</b>
+
+<b>Детали по дефектам:</b>
+
+• Царапины: Мелкие
+  Вычет: <b>5,000 ₽</b> 
+
+[11:23:19] FLOW: Step 9: Send Result
+
+[11:23:19] BOT: Send Message to 1000001
+   > Text: 📊 <b>Результат оценки</b>
+
+<b>Товар:</b> SimModel X 128GB
+
+💰 <b>Базовая цена:</b> 100,000 ₽
+📉 <b>Общий вычет:</b> 5,000 ₽
+✅ <b>Итоговая цена:</b> 95,000 ₽
+
+━━━━━━━━━━━━━━━━
+<b>Детали по дефектам:</b>
+
+• <b>Царапины:</b> Мелкие
+  Вычет: <b>5,000 ₽</b> 
+
+[11:23:19] BOT (Callback Answer): Answer to 2000001
+   > Text: ✅ Результат отправлен!, Alert: False
+
+[11:23:19] BOT (Answer): Reply to 2000001
+   > Text: ✅ <b>Результат отправлен оператору!</b>
+
+Ожидайте решения оператора.
+
+[11:23:19] FLOW: Step 10: Operator Accepts
+
+[11:23:19] BOT (Callback Answer): Answer to 1000001
+   > Text: ✅ Товар принят!, Alert: False
+
+[11:23:19] BOT (Edit): Edit message for 1000001
+   > Text: ✅ <b>Товар принят! Оценка завершена</b>
+
+None
+
+[11:23:19] BOT: Send Message to 2000001
+   > Text: ✅ <b>Оператор принял товар!</b>
+
+<b>Лот:</b> Лот Simulation / SimModel X 128GB - 22.11.2025 11:23
+
+Оценка успешно завершена.
+
+[11:23:19] SUCCESS: Deal closed successfully
+
+
+
+--- Simulation started at 2025-11-22 12:07:49.323698 ---
+==================================================
+
+[12:07:49] FLOW: Step 1: Operator starts
+
+[12:07:49] BOT (Answer): Reply to 1000001
+   > Text: Перед началом оценки выберите, что именно оценивается.
+Сначала укажите категорию:
+
+[12:07:49] FLOW: Step 2: Operator selects template directly
+
+[12:07:49] BOT (Edit): Edit message for 1000001
+   > Text: ✓ Выбран шаблон: SimModel X 128GB
+
+Оценка создана (ID: 196d198b-07e6-4977-9367-60b2d615c251)
+Категория: Simulation
+
+Начинаем заполнение карточки товара...
+
+[12:07:49] BOT (Callback Answer): Answer to 1000001
+   > Ack
+
+[12:07:49] BOT (Answer): Reply to 1000001
+   > Text: 📋 <b>Оценка дефектов</b>
+
+Выберите вкладку для оценки состояния товара:
+
+
+[12:07:49] FLOW: Step 3: Operator fills defects
+
+[12:07:49] BOT (Callback Answer): Answer to 1000001
+   > Ack
+
+[12:07:49] BOT (Edit): Edit message for 1000001
+   > Text: 📂 <b>Корпус</b>
+
+Выберите критерий для оценки:
+
+[12:07:49] BOT (Callback Answer): Answer to 1000001
+   > Ack
+
+[12:07:49] BOT (Callback Answer): Answer to 1000001
+   > Text: ✓ Выбор сохранен, Alert: False
+
+[12:07:49] BOT (Answer): Reply to 1000001
+   > Text: ✅ Выбор сохранен: <b>Царапины</b> - Мелкие
+
+Вы можете приложить фото дефекта или продолжить без него.
+
+[12:07:49] BOT (Callback Answer): Answer to 1000001
+   > Ack
+
+[12:07:49] BOT (Edit): Edit message for 1000001
+   > Text: 📂 <b>Корпус</b>
+
+Выберите критерий для оценки:
+
+[12:07:49] BOT (Callback Answer): Answer to 1000001
+   > Ack
+
+[12:07:49] BOT (Answer): Reply to 1000001
+   > Text: ✅ Вкладка 'Корпус' завершена!
+
+[12:07:49] BOT (Answer): Reply to 1000001
+   > Text: 📋 <b>Оценка дефектов</b>
+
+Выберите вкладку для оценки состояния товара:
+
+
+[12:07:49] BOT (Callback Answer): Answer to 1000001
+   > Ack
+
+[12:07:49] BOT (Answer): Reply to 1000001
+   > Text: ✅ <b>Заполнение завершено!</b>
+
+📦 <b>Товар:</b> SimModel X 128GB
+📝 <b>Атрибуты:</b> 0 заполнено
+⚠️ <b>Дефекты:</b> 1 отмечено
+
+Отправить оценку оценщику?
+
+[12:07:49] FLOW: Step 4: Send to Evaluator
+
+[12:07:49] BOT (Edit): Edit message for 1000001
+   > Text: ✅ Карточка товара заполнена и отправлена оценщику.
+
+Шаблон: SimModel X 128GB
+
+[12:07:49] BOT (Callback Answer): Answer to 1000001
+   > Ack
+
+[12:07:49] BOT (Answer): Reply to 1000001
+   > Text: Запрос на оценку создан.
+Лот: Лот Simulation / SimModel X 128GB - 22.11.2025 12:07
+Код: LOT-20251122120749-8CD1D8BC
+Ждите оценщика.
+
+[12:07:49] BOT: Send Message to 6836116825
+   > Text: 🔔 <b>Новый запрос на оценку</b>.
+Нажмите кнопку ниже:
+
+[12:07:49] BOT: Send Message to 7139074295
+   > Text: 🔔 <b>Новый запрос на оценку</b>.
+Нажмите кнопку ниже:
+
+[12:07:49] BOT: Send Message to 2000001
+   > Text: 🔔 <b>Новый запрос на оценку</b>.
+Нажмите кнопку ниже:
+
+[12:07:49] FLOW: Step 5: Evaluator accepts
+
+[12:07:49] BOT (Callback Answer): Answer to 2000001
+   > Text: Вы приняли оценку., Alert: False
+
+[12:07:49] BOT: Send Message to 1000001
+   > Text: Оценка активирована.
+Лот Simulation / SimModel X 128GB - 22.11.2025 12:07
+Код лота: LOT-20251122120749-8CD1D8BC
+Диалог открыт.
+
+[12:07:49] BOT: Send Message to 2000001
+   > Text: 📋 <b>Детали оценки #2</b>
+
+<b>Лот:</b> Лот Simulation / SimModel X 128GB - 22.11.2025 12:07
+<b>Код:</b> LOT-20251122120749-8CD1D8BC
+
+━━━━━━━━━━━━━━━━
+<b>📝 Атрибуты товара:</b>
+
+
+━━━━━━━━━━━━━━━━
+<b>⚠️ Дефекты:</b>
+
+
+<b>Корпус:</b>
+  • <b>Царапины:</b> Мелкие
+
+[12:07:49] BOT: Send Message to 2000001
+   > Text: ━━━━━━━━━━━━━━━━
+
+📊 <b>Готовы начать оценку?</b>
+
+Дефектов для оценки: <b>1 шт.</b>
+
+Нажмите кнопку ниже:
+
+[12:07:49] FLOW: Step 6: Start Assessment
+
+[12:07:49] BOT (Callback Answer): Answer to 2000001
+   > Ack
+
+[12:07:49] BOT (Answer): Reply to 2000001
+   > Text: 💰 <b>Шаг 1: Базовая цена</b>
+
+Укажите цену товара в идеальном состоянии (в рублях):
+
+[12:07:49] FLOW: Step 7: Base Price
+
+[12:07:49] BOT (Answer): Reply to 2000001
+   > Text: ✅ <b>Базовая цена:</b> 100,000 ₽
+
+[12:07:49] BOT (Answer): Reply to 2000001
+   > Text: ⚠️ <b>Оценка дефекта 1/1</b>
+
+📂 <b>Категория:</b> Корпус
+⚠️ <b>Дефект:</b> Царапины
+<b>Состояние:</b> Мелкие
+
+━━━━━━━━━━━━━━━━
+
+💰 Укажите вычет в рублях (0 - без вычета):
+
+[12:07:49] FLOW: Step 8: Defect Deduction
+
+[12:07:49] BOT (Answer): Reply to 2000001
+   > Text: ✅ Вычет сохранен: <b>5,000 ₽</b>
+
+Хотите добавить дополнительную информацию?
+
+[12:07:49] BOT (Callback Answer): Answer to 2000001
+   > Ack
+
+[12:07:49] BOT (Answer): Reply to 2000001
+   > Text: 📊 <b>Итоговая оценка</b>
+
+💰 Базовая цена: <b>100,000 ₽</b>
+⚠️ Всего дефектов: <b>1</b>
+📉 Общий вычет: <b>5,000 ₽</b>
+
+━━━━━━━━━━━━━━━━
+✅ <b>Итоговая цена: 95,000 ₽</b>
+
+<b>Детали по дефектам:</b>
+
+• Царапины: Мелкие
+  Вычет: <b>5,000 ₽</b> 
+
+[12:07:49] FLOW: Step 9: Send Result
+
+[12:07:49] BOT: Send Message to 1000001
+   > Text: 📊 <b>Результат оценки</b>
+
+<b>Товар:</b> SimModel X 128GB
+
+💰 <b>Базовая цена:</b> 100,000 ₽
+📉 <b>Общий вычет:</b> 5,000 ₽
+✅ <b>Итоговая цена:</b> 95,000 ₽
+
+━━━━━━━━━━━━━━━━
+<b>Детали по дефектам:</b>
+
+• <b>Царапины:</b> Мелкие
+  Вычет: <b>5,000 ₽</b> 
+
+[12:07:49] BOT (Callback Answer): Answer to 2000001
+   > Text: ✅ Результат отправлен!, Alert: False
+
+[12:07:49] BOT (Answer): Reply to 2000001
+   > Text: ✅ <b>Результат отправлен оператору!</b>
+
+Ожидайте решения оператора.
+
+[12:07:49] FLOW: Step 10: Operator Accepts
+
+[12:07:49] BOT (Callback Answer): Answer to 1000001
+   > Text: ✅ Товар принят!, Alert: False
+
+[12:07:49] BOT (Edit): Edit message for 1000001
+   > Text: ✅ <b>Товар принят! Оценка завершена</b>
+
+None
+
+[12:07:49] BOT: Send Message to 2000001
+   > Text: ✅ <b>Оператор принял товар!</b>
+
+<b>Лот:</b> Лот Simulation / SimModel X 128GB - 22.11.2025 12:07
+
+Оценка успешно завершена.
+
+[12:07:49] SUCCESS: Deal closed successfully
+
+
+
+--- Simulation started at 2025-11-22 12:07:56.858830 ---
+==================================================
+
+[12:07:56] FLOW: Step 1: Operator starts
+
+[12:07:56] BOT (Answer): Reply to 1000001
+   > Text: Перед началом оценки выберите, что именно оценивается.
+Сначала укажите категорию:
+
+[12:07:56] FLOW: Step 2: Operator selects template directly
+
+[12:07:56] BOT (Edit): Edit message for 1000001
+   > Text: ✓ Выбран шаблон: SimModel X 128GB
+
+Оценка создана (ID: 13cd1650-e08b-4fc1-ab80-beeec7ada70e)
+Категория: Simulation
+
+Начинаем заполнение карточки товара...
+
+[12:07:56] BOT (Callback Answer): Answer to 1000001
+   > Ack
+
+[12:07:56] BOT (Answer): Reply to 1000001
+   > Text: 📋 <b>Оценка дефектов</b>
+
+Выберите вкладку для оценки состояния товара:
+
+
+[12:07:56] FLOW: Step 3: Operator fills defects
+
+[12:07:56] BOT (Callback Answer): Answer to 1000001
+   > Ack
+
+[12:07:56] BOT (Edit): Edit message for 1000001
+   > Text: 📂 <b>Корпус</b>
+
+Выберите критерий для оценки:
+
+[12:07:56] BOT (Callback Answer): Answer to 1000001
+   > Ack
+
+[12:07:56] BOT (Callback Answer): Answer to 1000001
+   > Text: ✓ Выбор сохранен, Alert: False
+
+[12:07:56] BOT (Answer): Reply to 1000001
+   > Text: ✅ Выбор сохранен: <b>Царапины</b> - Мелкие
+
+Вы можете приложить фото дефекта или продолжить без него.
+
+[12:07:56] BOT (Callback Answer): Answer to 1000001
+   > Ack
+
+[12:07:56] BOT (Edit): Edit message for 1000001
+   > Text: 📂 <b>Корпус</b>
+
+Выберите критерий для оценки:
+
+[12:07:56] BOT (Callback Answer): Answer to 1000001
+   > Ack
+
+[12:07:56] BOT (Answer): Reply to 1000001
+   > Text: ✅ Вкладка 'Корпус' завершена!
+
+[12:07:56] BOT (Answer): Reply to 1000001
+   > Text: 📋 <b>Оценка дефектов</b>
+
+Выберите вкладку для оценки состояния товара:
+
+
+[12:07:56] BOT (Callback Answer): Answer to 1000001
+   > Ack
+
+[12:07:56] BOT (Answer): Reply to 1000001
+   > Text: ✅ <b>Заполнение завершено!</b>
+
+📦 <b>Товар:</b> SimModel X 128GB
+📝 <b>Атрибуты:</b> 0 заполнено
+⚠️ <b>Дефекты:</b> 1 отмечено
+
+Отправить оценку оценщику?
+
+[12:07:56] FLOW: Step 4: Send to Evaluator
+
+[12:07:56] BOT (Edit): Edit message for 1000001
+   > Text: ✅ Карточка товара заполнена и отправлена оценщику.
+
+Шаблон: SimModel X 128GB
+
+[12:07:56] BOT (Callback Answer): Answer to 1000001
+   > Ack
+
+[12:07:56] BOT (Answer): Reply to 1000001
+   > Text: Запрос на оценку создан.
+Лот: Лот Simulation / SimModel X 128GB - 22.11.2025 12:07
+Код: LOT-20251122120756-57A766F3
+Ждите оценщика.
+
+[12:07:56] BOT: Send Message to 6836116825
+   > Text: 🔔 <b>Новый запрос на оценку</b>.
+Нажмите кнопку ниже:
+
+[12:07:56] BOT: Send Message to 7139074295
+   > Text: 🔔 <b>Новый запрос на оценку</b>.
+Нажмите кнопку ниже:
+
+[12:07:56] BOT: Send Message to 2000001
+   > Text: 🔔 <b>Новый запрос на оценку</b>.
+Нажмите кнопку ниже:
+
+[12:07:56] FLOW: Step 5: Evaluator accepts
+
+[12:07:56] BOT (Callback Answer): Answer to 2000001
+   > Text: Вы приняли оценку., Alert: False
+
+[12:07:56] BOT: Send Message to 1000001
+   > Text: Оценка активирована.
+Лот Simulation / SimModel X 128GB - 22.11.2025 12:07
+Код лота: LOT-20251122120756-57A766F3
+Диалог открыт.
+
+[12:07:56] BOT: Send Message to 2000001
+   > Text: 📋 <b>Детали оценки #3</b>
+
+<b>Лот:</b> Лот Simulation / SimModel X 128GB - 22.11.2025 12:07
+<b>Код:</b> LOT-20251122120756-57A766F3
+
+━━━━━━━━━━━━━━━━
+<b>📝 Атрибуты товара:</b>
+
+
+━━━━━━━━━━━━━━━━
+<b>⚠️ Дефекты:</b>
+
+
+<b>Корпус:</b>
+  • <b>Царапины:</b> Мелкие
+
+[12:07:56] BOT: Send Message to 2000001
+   > Text: ━━━━━━━━━━━━━━━━
+
+📊 <b>Готовы начать оценку?</b>
+
+Дефектов для оценки: <b>1 шт.</b>
+
+Нажмите кнопку ниже:
+
+[12:07:56] FLOW: Step 6: Start Assessment
+
+[12:07:56] BOT (Callback Answer): Answer to 2000001
+   > Ack
+
+[12:07:56] BOT (Answer): Reply to 2000001
+   > Text: 💰 <b>Шаг 1: Базовая цена</b>
+
+Укажите цену товара в идеальном состоянии (в рублях):
+
+[12:07:56] FLOW: Step 7: Base Price
+
+[12:07:56] BOT (Answer): Reply to 2000001
+   > Text: ✅ <b>Базовая цена:</b> 100,000 ₽
+
+[12:07:56] BOT (Answer): Reply to 2000001
+   > Text: ⚠️ <b>Оценка дефекта 1/1</b>
+
+📂 <b>Категория:</b> Корпус
+⚠️ <b>Дефект:</b> Царапины
+<b>Состояние:</b> Мелкие
+
+━━━━━━━━━━━━━━━━
+
+💰 Укажите вычет в рублях (0 - без вычета):
+
+[12:07:56] FLOW: Step 8: Defect Deduction
+
+[12:07:56] BOT (Answer): Reply to 2000001
+   > Text: ✅ Вычет сохранен: <b>5,000 ₽</b>
+
+Хотите добавить дополнительную информацию?
+
+[12:07:56] BOT (Callback Answer): Answer to 2000001
+   > Ack
+
+[12:07:56] BOT (Answer): Reply to 2000001
+   > Text: 📊 <b>Итоговая оценка</b>
+
+💰 Базовая цена: <b>100,000 ₽</b>
+⚠️ Всего дефектов: <b>1</b>
+📉 Общий вычет: <b>5,000 ₽</b>
+
+━━━━━━━━━━━━━━━━
+✅ <b>Итоговая цена: 95,000 ₽</b>
+
+<b>Детали по дефектам:</b>
+
+• Царапины: Мелкие
+  Вычет: <b>5,000 ₽</b> 
+
+[12:07:56] FLOW: Step 9: Send Result
+
+[12:07:56] BOT: Send Message to 1000001
+   > Text: 📊 <b>Результат оценки</b>
+
+<b>Товар:</b> SimModel X 128GB
+
+💰 <b>Базовая цена:</b> 100,000 ₽
+📉 <b>Общий вычет:</b> 5,000 ₽
+✅ <b>Итоговая цена:</b> 95,000 ₽
+
+━━━━━━━━━━━━━━━━
+<b>Детали по дефектам:</b>
+
+• <b>Царапины:</b> Мелкие
+  Вычет: <b>5,000 ₽</b> 
+
+[12:07:56] BOT (Callback Answer): Answer to 2000001
+   > Text: ✅ Результат отправлен!, Alert: False
+
+[12:07:56] BOT (Answer): Reply to 2000001
+   > Text: ✅ <b>Результат отправлен оператору!</b>
+
+Ожидайте решения оператора.
+
+[12:07:56] FLOW: Step 10: Operator Accepts
+
+[12:07:57] BOT (Callback Answer): Answer to 1000001
+   > Text: ✅ Товар принят!, Alert: False
+
+[12:07:57] BOT (Edit): Edit message for 1000001
+   > Text: ✅ <b>Товар принят! Оценка завершена</b>
+
+None
+
+[12:07:57] BOT: Send Message to 2000001
+   > Text: ✅ <b>Оператор принял товар!</b>
+
+<b>Лот:</b> Лот Simulation / SimModel X 128GB - 22.11.2025 12:07
+
+Оценка успешно завершена.
+
+[12:07:57] SUCCESS: Deal closed successfully
+
+
+
+--- Simulation started at 2025-11-22 12:08:04.237062 ---
+==================================================
+
+[12:08:04] FLOW: Step 1: Operator starts
+
+[12:08:04] BOT (Answer): Reply to 1000001
+   > Text: Перед началом оценки выберите, что именно оценивается.
+Сначала укажите категорию:
+
+[12:08:04] FLOW: Step 2: Operator selects template directly
+
+[12:08:04] BOT (Edit): Edit message for 1000001
+   > Text: ✓ Выбран шаблон: SimModel X 128GB
+
+Оценка создана (ID: 9dd09712-4267-4c04-8770-576b6f3961e0)
+Категория: Simulation
+
+Начинаем заполнение карточки товара...
+
+[12:08:04] BOT (Callback Answer): Answer to 1000001
+   > Ack
+
+[12:08:04] BOT (Answer): Reply to 1000001
+   > Text: 📋 <b>Оценка дефектов</b>
+
+Выберите вкладку для оценки состояния товара:
+
+
+[12:08:04] FLOW: Step 3: Operator fills defects
+
+[12:08:04] BOT (Callback Answer): Answer to 1000001
+   > Ack
+
+[12:08:04] BOT (Edit): Edit message for 1000001
+   > Text: 📂 <b>Корпус</b>
+
+Выберите критерий для оценки:
+
+[12:08:04] BOT (Callback Answer): Answer to 1000001
+   > Ack
+
+[12:08:04] BOT (Callback Answer): Answer to 1000001
+   > Text: ✓ Выбор сохранен, Alert: False
+
+[12:08:04] BOT (Answer): Reply to 1000001
+   > Text: ✅ Выбор сохранен: <b>Царапины</b> - Мелкие
+
+Вы можете приложить фото дефекта или продолжить без него.
+
+[12:08:04] BOT (Callback Answer): Answer to 1000001
+   > Ack
+
+[12:08:04] BOT (Edit): Edit message for 1000001
+   > Text: 📂 <b>Корпус</b>
+
+Выберите критерий для оценки:
+
+[12:08:04] BOT (Callback Answer): Answer to 1000001
+   > Ack
+
+[12:08:04] BOT (Answer): Reply to 1000001
+   > Text: ✅ Вкладка 'Корпус' завершена!
+
+[12:08:04] BOT (Answer): Reply to 1000001
+   > Text: 📋 <b>Оценка дефектов</b>
+
+Выберите вкладку для оценки состояния товара:
+
+
+[12:08:04] BOT (Callback Answer): Answer to 1000001
+   > Ack
+
+[12:08:04] BOT (Answer): Reply to 1000001
+   > Text: ✅ <b>Заполнение завершено!</b>
+
+📦 <b>Товар:</b> SimModel X 128GB
+📝 <b>Атрибуты:</b> 0 заполнено
+⚠️ <b>Дефекты:</b> 1 отмечено
+
+Отправить оценку оценщику?
+
+[12:08:04] FLOW: Step 4: Send to Evaluator
+
+[12:08:04] BOT (Edit): Edit message for 1000001
+   > Text: ✅ Карточка товара заполнена и отправлена оценщику.
+
+Шаблон: SimModel X 128GB
+
+[12:08:04] BOT (Callback Answer): Answer to 1000001
+   > Ack
+
+[12:08:04] BOT (Answer): Reply to 1000001
+   > Text: Запрос на оценку создан.
+Лот: Лот Simulation / SimModel X 128GB - 22.11.2025 12:08
+Код: LOT-20251122120804-6F107D74
+Ждите оценщика.
+
+[12:08:04] BOT: Send Message to 6836116825
+   > Text: 🔔 <b>Новый запрос на оценку</b>.
+Нажмите кнопку ниже:
+
+[12:08:04] BOT: Send Message to 7139074295
+   > Text: 🔔 <b>Новый запрос на оценку</b>.
+Нажмите кнопку ниже:
+
+[12:08:04] BOT: Send Message to 2000001
+   > Text: 🔔 <b>Новый запрос на оценку</b>.
+Нажмите кнопку ниже:
+
+[12:08:04] FLOW: Step 5: Evaluator accepts
+
+[12:08:04] BOT (Callback Answer): Answer to 2000001
+   > Text: Вы приняли оценку., Alert: False
+
+[12:08:04] BOT: Send Message to 1000001
+   > Text: Оценка активирована.
+Лот Simulation / SimModel X 128GB - 22.11.2025 12:08
+Код лота: LOT-20251122120804-6F107D74
+Диалог открыт.
+
+[12:08:04] BOT: Send Message to 2000001
+   > Text: 📋 <b>Детали оценки #4</b>
+
+<b>Лот:</b> Лот Simulation / SimModel X 128GB - 22.11.2025 12:08
+<b>Код:</b> LOT-20251122120804-6F107D74
+
+━━━━━━━━━━━━━━━━
+<b>📝 Атрибуты товара:</b>
+
+
+━━━━━━━━━━━━━━━━
+<b>⚠️ Дефекты:</b>
+
+
+<b>Корпус:</b>
+  • <b>Царапины:</b> Мелкие
+
+[12:08:04] BOT: Send Message to 2000001
+   > Text: ━━━━━━━━━━━━━━━━
+
+📊 <b>Готовы начать оценку?</b>
+
+Дефектов для оценки: <b>1 шт.</b>
+
+Нажмите кнопку ниже:
+
+[12:08:04] FLOW: Step 6: Start Assessment
+
+[12:08:04] BOT (Callback Answer): Answer to 2000001
+   > Ack
+
+[12:08:04] BOT (Answer): Reply to 2000001
+   > Text: 💰 <b>Шаг 1: Базовая цена</b>
+
+Укажите цену товара в идеальном состоянии (в рублях):
+
+[12:08:04] FLOW: Step 7: Base Price
+
+[12:08:04] BOT (Answer): Reply to 2000001
+   > Text: ✅ <b>Базовая цена:</b> 100,000 ₽
+
+[12:08:04] BOT (Answer): Reply to 2000001
+   > Text: ⚠️ <b>Оценка дефекта 1/1</b>
+
+📂 <b>Категория:</b> Корпус
+⚠️ <b>Дефект:</b> Царапины
+<b>Состояние:</b> Мелкие
+
+━━━━━━━━━━━━━━━━
+
+💰 Укажите вычет в рублях (0 - без вычета):
+
+[12:08:04] FLOW: Step 8: Defect Deduction
+
+[12:08:04] BOT (Answer): Reply to 2000001
+   > Text: ✅ Вычет сохранен: <b>5,000 ₽</b>
+
+Хотите добавить дополнительную информацию?
+
+[12:08:04] BOT (Callback Answer): Answer to 2000001
+   > Ack
+
+[12:08:04] BOT (Answer): Reply to 2000001
+   > Text: 📊 <b>Итоговая оценка</b>
+
+💰 Базовая цена: <b>100,000 ₽</b>
+⚠️ Всего дефектов: <b>1</b>
+📉 Общий вычет: <b>5,000 ₽</b>
+
+━━━━━━━━━━━━━━━━
+✅ <b>Итоговая цена: 95,000 ₽</b>
+
+<b>Детали по дефектам:</b>
+
+• Царапины: Мелкие
+  Вычет: <b>5,000 ₽</b> 
+
+[12:08:04] FLOW: Step 9: Send Result
+
+[12:08:04] BOT: Send Message to 1000001
+   > Text: 📊 <b>Результат оценки</b>
+
+<b>Товар:</b> SimModel X 128GB
+
+💰 <b>Базовая цена:</b> 100,000 ₽
+📉 <b>Общий вычет:</b> 5,000 ₽
+✅ <b>Итоговая цена:</b> 95,000 ₽
+
+━━━━━━━━━━━━━━━━
+<b>Детали по дефектам:</b>
+
+• <b>Царапины:</b> Мелкие
+  Вычет: <b>5,000 ₽</b> 
+
+[12:08:04] BOT (Callback Answer): Answer to 2000001
+   > Text: ✅ Результат отправлен!, Alert: False
+
+[12:08:04] BOT (Answer): Reply to 2000001
+   > Text: ✅ <b>Результат отправлен оператору!</b>
+
+Ожидайте решения оператора.
+
+[12:08:04] FLOW: Step 10: Operator Accepts
+
+[12:08:04] BOT (Callback Answer): Answer to 1000001
+   > Text: ✅ Товар принят!, Alert: False
+
+[12:08:04] BOT (Edit): Edit message for 1000001
+   > Text: ✅ <b>Товар принят! Оценка завершена</b>
+
+None
+
+[12:08:04] BOT: Send Message to 2000001
+   > Text: ✅ <b>Оператор принял товар!</b>
+
+<b>Лот:</b> Лот Simulation / SimModel X 128GB - 22.11.2025 12:08
+
+Оценка успешно завершена.
+
+[12:08:04] SUCCESS: Deal closed successfully
+
+
+
+--- Simulation started at 2025-11-22 12:23:48.738192 ---
+==================================================
+
+[12:23:48] FLOW: Step 1: Operator starts
+
+[12:23:48] BOT (Answer): Reply to 1000001
+   > Text: Перед началом оценки выберите, что именно оценивается.
+Сначала укажите категорию:
+
+[12:23:48] FLOW: Step 2: Operator selects template directly
+
+[12:23:48] BOT (Edit): Edit message for 1000001
+   > Text: ✓ Выбран шаблон: SimModel X 128GB
+
+Оценка создана (ID: c747d6f7-83fb-40da-af4a-923c45bc4f21)
+Категория: Simulation
+
+Начинаем заполнение карточки товара...
+
+[12:23:48] BOT (Callback Answer): Answer to 1000001
+   > Ack
+
+[12:23:48] BOT (Answer): Reply to 1000001
+   > Text: 📋 <b>Оценка дефектов</b>
+
+Выберите вкладку для оценки состояния товара:
+
+
+[12:23:48] FLOW: Step 3: Operator fills defects
+
+[12:23:48] BOT (Callback Answer): Answer to 1000001
+   > Ack
+
+[12:23:48] BOT (Edit): Edit message for 1000001
+   > Text: 📂 <b>Корпус</b>
+
+Выберите критерий для оценки:
+
+[12:23:48] BOT (Callback Answer): Answer to 1000001
+   > Ack
+
+[12:23:48] BOT (Callback Answer): Answer to 1000001
+   > Text: ✓ Выбор сохранен, Alert: False
+
+[12:23:48] BOT (Answer): Reply to 1000001
+   > Text: ✅ Выбор сохранен: <b>Царапины</b> - Мелкие
+
+Вы можете приложить фото дефекта или продолжить без него.
+
+[12:23:48] BOT (Callback Answer): Answer to 1000001
+   > Ack
+
+[12:23:48] BOT (Edit): Edit message for 1000001
+   > Text: 📂 <b>Корпус</b>
+
+Выберите критерий для оценки:
+
+[12:23:48] BOT (Callback Answer): Answer to 1000001
+   > Ack
+
+[12:23:48] BOT (Answer): Reply to 1000001
+   > Text: ✅ Вкладка 'Корпус' завершена!
+
+[12:23:48] BOT (Answer): Reply to 1000001
+   > Text: 📋 <b>Оценка дефектов</b>
+
+Выберите вкладку для оценки состояния товара:
+
+
+[12:23:48] BOT (Callback Answer): Answer to 1000001
+   > Ack
+
+[12:23:48] BOT (Answer): Reply to 1000001
+   > Text: ✅ <b>Заполнение завершено!</b>
+
+📦 <b>Товар:</b> SimModel X 128GB
+📝 <b>Атрибуты:</b> 0 заполнено
+⚠️ <b>Дефекты:</b> 1 отмечено
+
+Отправить оценку оценщику?
+
+[12:23:48] FLOW: Step 4: Send to Evaluator
+
+[12:23:48] BOT (Edit): Edit message for 1000001
+   > Text: ✅ Карточка товара заполнена и отправлена оценщику.
+
+Шаблон: SimModel X 128GB
+
+[12:23:48] BOT (Callback Answer): Answer to 1000001
+   > Ack
+
+[12:23:48] BOT (Answer): Reply to 1000001
+   > Text: Запрос на оценку создан.
+Лот: Лот Simulation / SimModel X 128GB - 22.11.2025 12:23
+Код: LOT-20251122122348-6BDFB4C2
+Ждите оценщика.
+
+[12:23:48] BOT: Send Message to 6836116825
+   > Text: 🔔 <b>Новый запрос на оценку</b>.
+Нажмите кнопку ниже:
+
+[12:23:48] BOT: Send Message to 7139074295
+   > Text: 🔔 <b>Новый запрос на оценку</b>.
+Нажмите кнопку ниже:
+
+[12:23:48] BOT: Send Message to 2000001
+   > Text: 🔔 <b>Новый запрос на оценку</b>.
+Нажмите кнопку ниже:
+
+[12:23:48] FLOW: Step 5: Evaluator accepts
+
+[12:23:48] BOT (Callback Answer): Answer to 2000001
+   > Text: Вы приняли оценку., Alert: False
+
+[12:23:48] BOT: Send Message to 1000001
+   > Text: Оценка активирована.
+Лот Simulation / SimModel X 128GB - 22.11.2025 12:23
+Код лота: LOT-20251122122348-6BDFB4C2
+Диалог открыт.
+
+[12:23:48] BOT: Send Message to 2000001
+   > Text: 📋 <b>Детали оценки #5</b>
+
+<b>Лот:</b> Лот Simulation / SimModel X 128GB - 22.11.2025 12:23
+<b>Код:</b> LOT-20251122122348-6BDFB4C2
+
+━━━━━━━━━━━━━━━━
+<b>📝 Атрибуты товара:</b>
+
+
+━━━━━━━━━━━━━━━━
+<b>⚠️ Дефекты:</b>
+
+
+<b>Корпус:</b>
+  • <b>Царапины:</b> Мелкие
+
+[12:23:48] BOT: Send Message to 2000001
+   > Text: ━━━━━━━━━━━━━━━━
+
+📊 <b>Готовы начать оценку?</b>
+
+Дефектов для оценки: <b>1 шт.</b>
+
+Нажмите кнопку ниже:
+
+[12:23:48] FLOW: Step 6: Start Assessment
+
+[12:23:48] BOT (Callback Answer): Answer to 2000001
+   > Ack
+
+[12:23:48] BOT (Answer): Reply to 2000001
+   > Text: 💰 <b>Шаг 1: Базовая цена</b>
+
+Укажите цену товара в идеальном состоянии (в рублях):
+
+[12:23:48] FLOW: Step 7: Base Price
+
+[12:23:48] BOT (Answer): Reply to 2000001
+   > Text: ✅ <b>Базовая цена:</b> 100,000 ₽
+
+[12:23:48] BOT (Answer): Reply to 2000001
+   > Text: ⚠️ <b>Оценка дефекта 1/1</b>
+
+📂 <b>Категория:</b> Корпус
+⚠️ <b>Дефект:</b> Царапины
+<b>Состояние:</b> Мелкие
+
+━━━━━━━━━━━━━━━━
+
+💰 Укажите вычет в рублях (0 - без вычета):
+
+[12:23:48] FLOW: Step 8: Defect Deduction
+
+[12:23:48] BOT (Answer): Reply to 2000001
+   > Text: ✅ Вычет сохранен: <b>5,000 ₽</b>
+
+Хотите добавить дополнительную информацию?
+
+[12:23:48] BOT (Callback Answer): Answer to 2000001
+   > Ack
+
+[12:23:48] BOT (Answer): Reply to 2000001
+   > Text: 📊 <b>Итоговая оценка</b>
+
+💰 Базовая цена: <b>100,000 ₽</b>
+⚠️ Всего дефектов: <b>1</b>
+📉 Общий вычет: <b>5,000 ₽</b>
+
+━━━━━━━━━━━━━━━━
+✅ <b>Итоговая цена: 95,000 ₽</b>
+
+<b>Детали по дефектам:</b>
+
+• Царапины: Мелкие
+  Вычет: <b>5,000 ₽</b> 
+
+[12:23:48] FLOW: Step 9: Send Result
+
+[12:23:48] BOT: Send Message to 1000001
+   > Text: 📊 <b>Результат оценки</b>
+
+<b>Товар:</b> SimModel X 128GB
+
+💰 <b>Базовая цена:</b> 100,000 ₽
+📉 <b>Общий вычет:</b> 5,000 ₽
+✅ <b>Итоговая цена:</b> 95,000 ₽
+
+━━━━━━━━━━━━━━━━
+<b>Детали по дефектам:</b>
+
+• <b>Царапины:</b> Мелкие
+  Вычет: <b>5,000 ₽</b> 
+
+[12:23:48] BOT (Callback Answer): Answer to 2000001
+   > Text: ✅ Результат отправлен!, Alert: False
+
+[12:23:48] BOT (Answer): Reply to 2000001
+   > Text: ✅ <b>Результат отправлен оператору!</b>
+
+Ожидайте решения оператора.
+
+[12:23:48] FLOW: Step 10: Operator Accepts
+
+[12:23:48] BOT (Callback Answer): Answer to 1000001
+   > Text: ✅ Товар принят!, Alert: False
+
+[12:23:48] BOT (Edit): Edit message for 1000001
+   > Text: ✅ <b>Товар принят! Оценка завершена</b>
+
+None
+
+[12:23:48] BOT: Send Message to 2000001
+   > Text: ✅ <b>Оператор принял товар!</b>
+
+<b>Лот:</b> Лот Simulation / SimModel X 128GB - 22.11.2025 12:23
+
+Оценка успешно завершена.
+
+[12:23:48] SUCCESS: Deal closed successfully
+

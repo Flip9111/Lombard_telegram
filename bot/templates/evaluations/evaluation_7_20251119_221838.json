@@ -1,0 +1,41 @@
+{
+  "type": "evaluation",
+  "schema_version": "2.0",
+  "evaluation_id": "ec1a8604-566f-49fc-9783-5b6200270c7b",
+  "created_at": "2025-11-19T22:18:38.004310",
+  "session_id": 7,
+  "lot_code": "LOT-20251119210637-3242BEBC",
+  "lot_label": "Лот Техника / Ноутбуки / Типовой шаблон Ноутбуки - 19.11.2025 21:06",
+  "template": {
+    "object_id": "",
+    "title": "Типовой шаблон Ноутбуки",
+    "category_path": ""
+  },
+  "device": {
+    "model": "",
+    "serial_number": null,
+    "attributes": {
+      "Модель": "iPhone 14",
+      "Производитель": "Apple",
+      "Процессор": "A15 Bionic",
+      "Серийный номер": "YGFCYYDJgQ",
+      "Год выпуска": "2023",
+      "Объем оперативной памяти": "1234",
+      "Объем жесткого диска": "1234"
+    },
+    "defects": {
+      "tab-laptop-body": {
+        "defect_details": {
+          "item-body-condition": {
+            "option_id": "opt-body-scratches",
+            "label": "Царапины",
+            "criterion_title": "Состояние корпуса",
+            "photo_url": "AgACAgIAAxkBAAIFfmkd6G1cOYfFxwOYeZu5FOpZ-KImAALGC2sbRubxSC9-biOjKTHCAQADAgADeQADNgQ"
+          }
+        },
+        "item-body-condition": "opt-body-scratches"
+      }
+    }
+  },
+  "evaluator_data": {}
+}

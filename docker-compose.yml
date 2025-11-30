@@ -1,0 +1,98 @@
+version: "3.8"
+
+networks:
+  bot_network:
+    driver: bridge
+
+services:
+  bot_lombard67bot:
+    restart: always
+    build:
+      context: .
+      dockerfile: Dockerfile
+    volumes:
+      - .:/app
+    env_file:
+      - ./lombard67bot.env
+    command: ["python", "./run.py"]
+    depends_on:
+      - pgdb_bot_0
+      - redis_lombard67bot
+    environment:
+      - DB_HOST=${DB_HOST}
+      - DB_PORT=${DB_PORT}
+      - DB_USER=${DB_USER}
+      - DB_PASS=${DB_PASS}
+      - DB_NAME=${DB_NAME}
+      - REDIS_HOST=redis_lombard67bot
+    networks:
+      - bot_network
+
+  pgdb_bot_0:
+    container_name: pgdb_bot_0
+    restart: always
+    image: postgres
+    env_file:
+      - ./lombard67bot.env
+    environment:
+      - POSTGRES_DB=${DB_NAME}
+      - POSTGRES_USER=${DB_USER}
+      - POSTGRES_PASSWORD=${DB_PASS}
+    volumes:
+      - ./services/pgdbdata:/var/lib/postgresql/data/
+    networks:
+      - bot_network
+
+  redis_lombard67bot:
+    container_name: redis_lombard67bot
+    image: redis:latest
+    volumes:
+      - ./services/pgdbdata:/data
+    networks:
+      - bot_network
+
+  bot_ruslombardbot:
+    restart: always
+    build:
+      context: .
+      dockerfile: Dockerfile
+    volumes:
+      - .:/app
+    env_file:
+      - ./ruslombardbot.env
+    command: ["python", "./run.py"]
+    depends_on:
+      - pgdb_bot_1
+      - redis_ruslombardbot
+    environment:
+      - DB_HOST=${DB_HOST}
+      - DB_PORT=${DB_PORT}
+      - DB_USER=${DB_USER}
+      - DB_PASS=${DB_PASS}
+      - DB_NAME=${DB_NAME}
+      - REDIS_HOST=redis_ruslombardbot
+    networks:
+      - bot_network
+
+  pgdb_bot_1:
+    container_name: pgdb_bot_1
+    restart: always
+    image: postgres
+    env_file:
+      - ./ruslombardbot.env
+    environment:
+      - POSTGRES_DB=${DB_NAME}
+      - POSTGRES_USER=${DB_USER}
+      - POSTGRES_PASSWORD=${DB_PASS}
+    volumes:
+      - ./services/pgdbdata:/var/lib/postgresql/data/
+    networks:
+      - bot_network
+
+  redis_ruslombardbot:
+    container_name: redis_ruslombardbot
+    image: redis:latest
+    volumes:
+      - ./services/pgdbdata:/data
+    networks:
+      - bot_network

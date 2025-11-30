@@ -1,0 +1,23 @@
+{
+  "type": "evaluation",
+  "schema_version": "2.0",
+  "evaluation_id": "dabb9aa7-8331-47e7-9c70-ba2fb1f95861",
+  "created_at": "2025-11-19T16:08:32.499550",
+  "template": {
+    "object_id": "ced96db3-a77c-4c05-bf6d-d04da842632f",
+    "title": "Ki9t",
+    "category_path": "Техника/Телефоны/Xiaomi"
+  },
+  "device": {
+    "model": "",
+    "serial_number": null
+  },
+  "defect_tabs": [],
+  "evaluator_data": {
+    "price_adjustments": [],
+    "final_price_rub": null,
+    "notes": null,
+    "evaluator_id": null,
+    "evaluated_at": null
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "evaluation",
+  "schema_version": "2.0",
+  "evaluation_id": "3a04c715-f084-4dec-a2a5-fad467e8f20c",
+  "created_at": "2025-11-20T11:00:56.047781",
+  "template": {
+    "object_id": "f6a7b8c9-d0e1-4234-f567-a8b9c0d1e234",
+    "title": "Типовой шаблон Телевизоры",
+    "category_path": "Техника/Телевизоры"
+  },
+  "device": {
+    "model": "",
+    "serial_number": null
+  },
+  "defect_tabs": [],
+  "evaluator_data": {
+    "price_adjustments": [],
+    "final_price_rub": null,
+    "notes": null,
+    "evaluator_id": null,
+    "evaluated_at": null
+  }
+}

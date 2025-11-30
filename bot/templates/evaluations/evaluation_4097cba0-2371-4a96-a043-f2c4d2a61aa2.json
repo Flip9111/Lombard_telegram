@@ -1,0 +1,42 @@
+{
+  "type": "evaluation",
+  "schema_version": "2.0",
+  "evaluation_id": "4097cba0-2371-4a96-a043-f2c4d2a61aa2",
+  "created_at": "2025-11-24T15:27:35.124937",
+  "template": {
+    "object_id": "a1b2c3d4-e5f6-4789-a012-b3c4d5e6f789",
+    "title": "Типовой шаблон iPhone",
+    "category_path": "Техника/Телефоны/iPhone"
+  },
+  "device": {
+    "model": "",
+    "serial_number": null,
+    "attributes": {
+      "Модель": "Kyocera Ecosys M2135DN",
+      "Цвет": "белый",
+      "Объем памяти": "666",
+      "IMEI": "Ru4u"
+    },
+    "defects": {
+      "tab-iphone-screen": {
+        "defect_details": {
+          "item-screen-brightness": {
+            "option_id": "opt-brightness-low",
+            "label": "Пониженная",
+            "criterion_title": "Яркость экрана",
+            "photo_urls": []
+          }
+        },
+        "item-screen-brightness": "opt-brightness-low"
+      }
+    }
+  },
+  "defect_tabs": [],
+  "evaluator_data": {
+    "price_adjustments": [],
+    "final_price_rub": null,
+    "notes": null,
+    "evaluator_id": null,
+    "evaluated_at": null
+  }
+}

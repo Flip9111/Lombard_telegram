@@ -1,0 +1,61 @@
+{
+  "type": "evaluation",
+  "schema_version": "2.0",
+  "evaluation_id": "c53026f2-0ff5-44c1-b018-b0d5d40dc56d",
+  "created_at": "2025-11-19T21:40:21.939898",
+  "template": {
+    "object_id": "c3d4e5f6-a7b8-4901-c234-d5e6f7a8b901",
+    "title": "Типовой шаблон Xiaomi",
+    "category_path": "Техника/Телефоны/Xiaomi"
+  },
+  "device": {
+    "model": "",
+    "serial_number": null,
+    "attributes": {
+      "Объем памяти": "128GB",
+      "IMEI": "352937903786652",
+      "Цвет": "Midnight",
+      "Модель": "123"
+    },
+    "defects": {
+      "tab-xiaomi-screen": {
+        "defect_details": {
+          "item-screen-condition": {
+            "option_id": "opt-screen-medium",
+            "label": "Царапины (средние)",
+            "criterion_title": "Состояние экрана",
+            "photo_url": null
+          },
+          "custom_9ecdc145": {
+            "option_id": "custom",
+            "label": "321",
+            "criterion_title": "Пользовательский дефект",
+            "photo_url": null,
+            "is_custom": true
+          }
+        },
+        "item-screen-condition": "opt-screen-medium",
+        "custom_9ecdc145": "custom"
+      },
+      "tab-xiaomi-body": {
+        "defect_details": {
+          "item-body-condition": {
+            "option_id": "opt-body-major",
+            "label": "Царапины (большие)",
+            "criterion_title": "Состояние корпуса",
+            "photo_url": "AgACAgIAAxkBAAIFfmkd6G1cOYfFxwOYeZu5FOpZ-KImAALGC2sbRubxSC9-biOjKTHCAQADAgADeQADNgQ"
+          }
+        },
+        "item-body-condition": "opt-body-major"
+      }
+    }
+  },
+  "defect_tabs": [],
+  "evaluator_data": {
+    "price_adjustments": [],
+    "final_price_rub": null,
+    "notes": null,
+    "evaluator_id": null,
+    "evaluated_at": null
+  }
+}

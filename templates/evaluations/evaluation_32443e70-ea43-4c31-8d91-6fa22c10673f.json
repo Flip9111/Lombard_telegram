@@ -1,0 +1,23 @@
+{
+  "type": "evaluation",
+  "schema_version": "2.0",
+  "evaluation_id": "32443e70-ea43-4c31-8d91-6fa22c10673f",
+  "created_at": "2025-11-22T11:22:47.575079",
+  "template": {
+    "object_id": "sim-model-x",
+    "title": "SimModel X 128GB",
+    "category_path": "Simulation"
+  },
+  "device": {
+    "model": "SimModel X",
+    "serial_number": null
+  },
+  "defect_tabs": [],
+  "evaluator_data": {
+    "price_adjustments": [],
+    "final_price_rub": null,
+    "notes": null,
+    "evaluator_id": null,
+    "evaluated_at": null
+  }
+}

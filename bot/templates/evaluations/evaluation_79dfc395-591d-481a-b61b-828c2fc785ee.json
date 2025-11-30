@@ -1,0 +1,30 @@
+{
+  "type": "evaluation",
+  "schema_version": "2.0",
+  "evaluation_id": "79dfc395-591d-481a-b61b-828c2fc785ee",
+  "created_at": "2025-11-19T18:50:14.291815",
+  "template": {
+    "object_id": "e5f6a7b8-c9d0-4123-e456-f7a8b9c0d123",
+    "title": "Типовой шаблон Ноутбуки",
+    "category_path": "Техника/Ноутбуки"
+  },
+  "device": {
+    "model": "",
+    "serial_number": null,
+    "attributes": {
+      "Модель": "111",
+      "Производитель": "111",
+      "Процессор": "111",
+      "Объем оперативной памяти": "1111",
+      "Объем жесткого диска": "2222"
+    }
+  },
+  "defect_tabs": [],
+  "evaluator_data": {
+    "price_adjustments": [],
+    "final_price_rub": null,
+    "notes": null,
+    "evaluator_id": null,
+    "evaluated_at": null
+  }
+}

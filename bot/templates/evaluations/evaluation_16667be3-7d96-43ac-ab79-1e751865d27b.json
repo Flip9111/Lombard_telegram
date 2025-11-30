@@ -1,0 +1,30 @@
+{
+  "type": "evaluation",
+  "schema_version": "2.0",
+  "evaluation_id": "16667be3-7d96-43ac-ab79-1e751865d27b",
+  "created_at": "2025-11-19T19:02:06.463135",
+  "template": {
+    "object_id": "a1b2c3d4-e5f6-4789-a012-b3c4d5e6f789",
+    "title": "Типовой шаблон iPhone",
+    "category_path": "Техника/Телефоны/iPhone"
+  },
+  "device": {
+    "model": "",
+    "serial_number": null,
+    "attributes": {
+      "Модель": "iPhone 14",
+      "IMEI": "35239703786652",
+      "Серийный номер": "YGFYCYDJSJQ",
+      "Цвет": "Midnight",
+      "Объем памяти": "111"
+    }
+  },
+  "defect_tabs": [],
+  "evaluator_data": {
+    "price_adjustments": [],
+    "final_price_rub": null,
+    "notes": null,
+    "evaluator_id": null,
+    "evaluated_at": null
+  }
+}

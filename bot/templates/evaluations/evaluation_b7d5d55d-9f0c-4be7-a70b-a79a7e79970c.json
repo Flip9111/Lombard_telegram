@@ -1,0 +1,43 @@
+{
+  "type": "evaluation",
+  "schema_version": "2.0",
+  "evaluation_id": "b7d5d55d-9f0c-4be7-a70b-a79a7e79970c",
+  "created_at": "2025-11-19T23:30:21.147326",
+  "template": {
+    "object_id": "a1b2c3d4-e5f6-4789-a012-b3c4d5e6f789",
+    "title": "Типовой шаблон iPhone",
+    "category_path": "Техника/Телефоны/iPhone"
+  },
+  "device": {
+    "model": "",
+    "serial_number": null,
+    "attributes": {
+      "Модель": "iPhone 14",
+      "Объем памяти": "GVD32",
+      "IMEI": "352937903786652",
+      "Серийный номер": "YGFCYYDJgQ",
+      "Цвет": "Midnight"
+    },
+    "defects": {
+      "tab-iphone-battery": {
+        "defect_details": {
+          "item-battery-capacity": {
+            "option_id": "opt-battery-80-89",
+            "label": "80-89%",
+            "criterion_title": "Емкость батареи",
+            "photo_url": null
+          }
+        },
+        "item-battery-capacity": "opt-battery-80-89"
+      }
+    }
+  },
+  "defect_tabs": [],
+  "evaluator_data": {
+    "price_adjustments": [],
+    "final_price_rub": null,
+    "notes": null,
+    "evaluator_id": null,
+    "evaluated_at": null
+  }
+}

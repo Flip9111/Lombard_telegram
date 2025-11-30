@@ -1,0 +1,58 @@
+{
+  "type": "evaluation",
+  "schema_version": "2.0",
+  "evaluation_id": "465467eb-9501-4e5b-bc66-b8fc9993897b",
+  "created_at": "2025-11-24T17:41:00.818765",
+  "template": {
+    "object_id": "e5f6a7b8-c9d0-4123-e456-f7a8b9c0d123",
+    "title": "Типовой шаблон Ноутбуки",
+    "category_path": "Техника/Ноутбуки"
+  },
+  "device": {
+    "model": "",
+    "serial_number": null,
+    "attributes": {
+      "Модель": "HUAWEI MateBook D 16",
+      "Производитель": "HUAWEI",
+      "Процессор": "Intel Core i7-13700H",
+      "Объем оперативной памяти": "16 ГБ",
+      "Объем жесткого диска": "512 ГБ",
+      "Диагональ экрана": "16 дюймов",
+      "Год выпуска": "2024"
+    },
+    "defects": {
+      "tab-laptop-screen": {
+        "defect_details": {
+          "item-screen-condition": {
+            "option_id": "opt-screen-crack",
+            "label": "Трещина",
+            "criterion_title": "Состояние экрана",
+            "photo_urls": [
+              "AgACAgIAAxkBAAIKe2kkbzr3hSpdQGaNGFzCWNWjZ2-yAAJIEGsbk_MgSXwLiR6gl1gVAQADAgADeAADNgQ"
+            ]
+          }
+        },
+        "item-screen-condition": "opt-screen-crack"
+      },
+      "tab-laptop-keyboard": {
+        "defect_details": {
+          "item-keyboard-condition": {
+            "option_id": "opt-keyboard-ok",
+            "label": "Работает",
+            "criterion_title": "Состояние клавиатуры",
+            "photo_urls": []
+          }
+        },
+        "item-keyboard-condition": "opt-keyboard-ok"
+      }
+    }
+  },
+  "defect_tabs": [],
+  "evaluator_data": {
+    "price_adjustments": [],
+    "final_price_rub": null,
+    "notes": null,
+    "evaluator_id": null,
+    "evaluated_at": null
+  }
+}

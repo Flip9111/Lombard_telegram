@@ -1,0 +1,23 @@
+{
+  "type": "evaluation",
+  "schema_version": "2.0",
+  "evaluation_id": "b1420d0e-a1c5-4e49-8753-0c9f3e464f18",
+  "created_at": "2025-11-19T16:38:32.630127",
+  "template": {
+    "object_id": "b2c3d4e5-f6a7-4890-b123-c4d5e6f7a890",
+    "title": "Типовой шаблон Samsung",
+    "category_path": "Техника/Телефоны/Samsung"
+  },
+  "device": {
+    "model": "",
+    "serial_number": null
+  },
+  "defect_tabs": [],
+  "evaluator_data": {
+    "price_adjustments": [],
+    "final_price_rub": null,
+    "notes": null,
+    "evaluator_id": null,
+    "evaluated_at": null
+  }
+}

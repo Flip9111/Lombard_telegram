@@ -1,0 +1,45 @@
+{
+  "type": "evaluation",
+  "schema_version": "2.0",
+  "evaluation_id": "19bb4c5a-078e-4527-9d86-9522152f8fc0",
+  "created_at": "2025-11-19T21:04:51.397192",
+  "template": {
+    "object_id": "e5f6a7b8-c9d0-4123-e456-f7a8b9c0d123",
+    "title": "Типовой шаблон Ноутбуки",
+    "category_path": "Техника/Ноутбуки"
+  },
+  "device": {
+    "model": "",
+    "serial_number": null,
+    "attributes": {
+      "Модель": "iPhone 14",
+      "Производитель": "Apple",
+      "Процессор": "A15 Bionic",
+      "Серийный номер": "YGFCYYDJgQ",
+      "Год выпуска": "2023",
+      "Объем оперативной памяти": "1234",
+      "Объем жесткого диска": "1234"
+    },
+    "defects": {
+      "tab-laptop-body": {
+        "defect_details": {
+          "item-body-condition": {
+            "option_id": "opt-body-scratches",
+            "label": "Царапины",
+            "criterion_title": "Состояние корпуса",
+            "photo_url": "AgACAgIAAxkBAAIFfmkd6G1cOYfFxwOYeZu5FOpZ-KImAALGC2sbRubxSC9-biOjKTHCAQADAgADeQADNgQ"
+          }
+        },
+        "item-body-condition": "opt-body-scratches"
+      }
+    }
+  },
+  "defect_tabs": [],
+  "evaluator_data": {
+    "price_adjustments": [],
+    "final_price_rub": null,
+    "notes": null,
+    "evaluator_id": null,
+    "evaluated_at": null
+  }
+}

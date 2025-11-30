@@ -1,0 +1,51 @@
+{
+  "type": "evaluation",
+  "schema_version": "2.0",
+  "evaluation_id": "151fce92-648c-4bf2-bb1d-190119aa02f4",
+  "created_at": "2025-11-19T22:06:27.574394",
+  "template": {
+    "object_id": "f6a7b8c9-d0e1-4234-f567-a8b9c0d1e234",
+    "title": "Типовой шаблон Телевизоры",
+    "category_path": "Техника/Телевизоры"
+  },
+  "device": {
+    "model": "",
+    "serial_number": null,
+    "attributes": {
+      "Модель": "iPhone 14",
+      "Производитель": "Apple",
+      "Разрешение": "2532x1170",
+      "Серийный номер": "YGFCYYDJgQ",
+      "Год выпуска": "2023",
+      "Диагональ": "15"
+    },
+    "defects": {
+      "tab-tv-functionality": {
+        "defect_details": {
+          "item-sound": {
+            "option_id": "opt-sound-issues",
+            "label": "Есть проблемы",
+            "criterion_title": "Звук",
+            "photo_url": null
+          },
+          "item-remote": {
+            "option_id": "opt-remote-missing",
+            "label": "Отсутствует",
+            "criterion_title": "Пульт управления",
+            "photo_url": null
+          }
+        },
+        "item-sound": "opt-sound-issues",
+        "item-remote": "opt-remote-missing"
+      }
+    }
+  },
+  "defect_tabs": [],
+  "evaluator_data": {
+    "price_adjustments": [],
+    "final_price_rub": null,
+    "notes": null,
+    "evaluator_id": null,
+    "evaluated_at": null
+  }
+}

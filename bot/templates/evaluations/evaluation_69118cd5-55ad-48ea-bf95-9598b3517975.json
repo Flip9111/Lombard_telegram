@@ -1,0 +1,43 @@
+{
+  "type": "evaluation",
+  "schema_version": "2.0",
+  "evaluation_id": "69118cd5-55ad-48ea-bf95-9598b3517975",
+  "created_at": "2025-11-19T23:32:43.741127",
+  "template": {
+    "object_id": "a1b2c3d4-e5f6-4789-a012-b3c4d5e6f789",
+    "title": "Типовой шаблон iPhone",
+    "category_path": "Техника/Телефоны/iPhone"
+  },
+  "device": {
+    "model": "",
+    "serial_number": null,
+    "attributes": {
+      "Модель": "iPhone 14",
+      "Объем памяти": "512GB",
+      "IMEI": "352937903786652",
+      "Серийный номер": "YGFCYYDJgQ",
+      "Цвет": "Midnight"
+    },
+    "defects": {
+      "tab-iphone-body": {
+        "defect_details": {
+          "item-body-condition": {
+            "option_id": "opt-body-minor",
+            "label": "Мелкие потертости",
+            "criterion_title": "Состояние корпуса",
+            "photo_url": "AgACAgIAAxkBAAIFfmkd6G1cOYfFxwOYeZu5FOpZ-KImAALGC2sbRubxSC9-biOjKTHCAQADAgADeQADNgQ"
+          }
+        },
+        "item-body-condition": "opt-body-minor"
+      }
+    }
+  },
+  "defect_tabs": [],
+  "evaluator_data": {
+    "price_adjustments": [],
+    "final_price_rub": null,
+    "notes": null,
+    "evaluator_id": null,
+    "evaluated_at": null
+  }
+}

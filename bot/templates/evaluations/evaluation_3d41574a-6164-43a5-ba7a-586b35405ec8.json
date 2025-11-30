@@ -1,0 +1,43 @@
+{
+  "type": "evaluation",
+  "schema_version": "2.0",
+  "evaluation_id": "3d41574a-6164-43a5-ba7a-586b35405ec8",
+  "created_at": "2025-11-19T23:46:06.273029",
+  "template": {
+    "object_id": "a1b2c3d4-e5f6-4789-a012-b3c4d5e6f789",
+    "title": "Типовой шаблон iPhone",
+    "category_path": "Техника/Телефоны/iPhone"
+  },
+  "device": {
+    "model": "",
+    "serial_number": null,
+    "attributes": {
+      "Модель": "iPhone 14",
+      "Объем памяти": "128GB",
+      "IMEI": "352937903786652",
+      "Серийный номер": "YGFCYYDJgQ",
+      "Цвет": "Midnight"
+    },
+    "defects": {
+      "tab-iphone-battery": {
+        "defect_details": {
+          "item-battery-capacity": {
+            "option_id": "opt-battery-70-79",
+            "label": "70-79%",
+            "criterion_title": "Емкость батареи",
+            "photo_url": null
+          }
+        },
+        "item-battery-capacity": "opt-battery-70-79"
+      }
+    }
+  },
+  "defect_tabs": [],
+  "evaluator_data": {
+    "price_adjustments": [],
+    "final_price_rub": null,
+    "notes": null,
+    "evaluator_id": null,
+    "evaluated_at": null
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "type": "evaluation",
+  "schema_version": "2.0",
+  "evaluation_id": "03cdd5c2-edd9-4f35-b078-f81745687918",
+  "created_at": "2025-11-20T11:07:10.492054",
+  "template": {
+    "object_id": "c3d4e5f6-a7b8-4901-c234-d5e6f7a8b901",
+    "title": "Типовой шаблон Xiaomi",
+    "category_path": "Техника/Телефоны/Xiaomi"
+  },
+  "device": {
+    "model": "",
+    "serial_number": null,
+    "attributes": {
+      "Модель": "Samsung UE43DUZ1OOUXRU",
+      "Цвет": "черный",
+      "Объем памяти": "!",
+      "IMEI": "?"
+    },
+    "defects": {
+      "tab-xiaomi-screen": {
+        "defect_details": {
+          "item-screen-condition": {
+            "option_id": "opt-screen-perfect",
+            "label": "Целый",
+            "criterion_title": "Состояние экрана",
+            "photo_urls": [
+              "AgACAgIAAxkBAAIIdGkezNakXFNtu-TbKuRx7e7fFa4SAALRDWsbtTj4SKzJPW36lQafAQADAgADeQADNgQ"
+            ]
+          }
+        },
+        "item-screen-condition": "opt-screen-perfect"
+      }
+    }
+  },
+  "defect_tabs": [],
+  "evaluator_data": {
+    "price_adjustments": [],
+    "final_price_rub": null,
+    "notes": null,
+    "evaluator_id": null,
+    "evaluated_at": null
+  }
+}
