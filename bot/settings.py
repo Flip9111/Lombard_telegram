@@ -35,10 +35,10 @@ class Env(BaseSettings):
     @property
     def DATABASE_URL(self) -> str:
         if self.USE_POSTGRES:
-            if self.BOT_NAME == "ruslombardbot":
-                return "postgresql+asyncpg://main_u:ckipPr&o3d!@31.184.218.4:5432/ruslombardbot"
-            if self.BOT_NAME == "lombard67bot":
-                return "postgresql+asyncpg://main_u:ckipPr&o3d!@31.184.218.4:5432/lombard67bot"
+            if self.BOT_NAME == "ru0b0t":
+                return "postgresql+asyncpg://m0:c0@0.0.0.0:5432/r0dbot"
+            if self.BOT_NAME == "l07bot":
+                return "postgresql+asyncpg://m0:c0@0.0.0.0:5432/l07bot"
             return f"postgresql+asyncpg://{self.DB_USER}:{self.DB_PASS}@{self.DB_HOST}:{self.DB_PORT}/{self.DB_NAME}"
 
         sqlite_path = Path(__file__).resolve().parent / "database" / "local.sqlite3"
